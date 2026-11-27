@@ -92,13 +92,14 @@ All 5 models are trained and evaluated on the **same preprocessed dataset / same
 ## Repository / Folder Structure
 
 ```
-ML_Experiment_Cognizant/
+CustomerChurnPrediction/
 ├── README.md                              # This file
 ├── requirements.txt                       # Python dependencies
+├── test_data.csv                          # Test data created after 80-20 split of data
 ├── data/
-│   ├── Telco-Customer-Churn.csv           # Test/experiment data used
+│   ├── Telco-Customer-Churn.csv           # Experiment data incase direct download doesn't work
 │   └── model_comparison_results.csv       # Generated evaluation metrics table
-├── notebooks/
+├── model/
 │   └── ML_Experiment_Telco_Churn.ipynb    # Full experiment: preprocessing, 5 models, metrics
 └── screenshots/
     ├── class_distribution.png             # Target class distribution
