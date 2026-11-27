@@ -124,7 +124,7 @@ pip install -r requirements.txt
 4. Open the notebook:
 
 ```text
-notebooks/ML_Experiment_Telco_Churn.ipynb
+model/ML_Experiment_Telco_Churn.ipynb
 ```
 
 5. Select the appropriate Python kernel in Visual Studio Code and click **Run All** to execute all notebook cells.
