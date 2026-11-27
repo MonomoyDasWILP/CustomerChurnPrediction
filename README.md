@@ -1,7 +1,9 @@
 # Machine Learning Assignment 2
 
 **BITS ID:** 2026CT05095
-**Course:** Machine Learning  
+
+**Course:** Machine Learning 
+
 **Task:** Classification model development and comparison
 
 ## Problem Statement
